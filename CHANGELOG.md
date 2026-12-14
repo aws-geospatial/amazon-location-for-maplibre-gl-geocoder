@@ -6,6 +6,7 @@
 
 - Bump markdown-it from 14.1.1 to 14.2.0
 - Bump shell-quote from 1.8.1 to 1.8.4
+- Fix Dependabot alerts: update `cross-spawn` (6.0.10, 7.1.2) and bump `eslint` and `@typescript-eslint` packages so they use patched `minimatch`
 
 # 2.0.7
 ### ✨ Features and improvements
