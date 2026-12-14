@@ -133,7 +133,7 @@ export enum CountriesEnum {
   "Cocos Keeling Islands" = "CCK",
   Colombia = "COL",
   Comoros = "COM",
-  "Congo" = "COG",
+  Congo = "COG",
   "Congo Democratic Republic" = "COD",
   "Cook Islands" = "COK",
   "Costa Rica" = "CRI",
@@ -262,7 +262,7 @@ export enum CountriesEnum {
   "Puerto Rico" = "PRI",
   Qatar = "QAT",
   "Republic of North Macedonia" = "MKD",
-  "Réunion" = "REU",
+  Réunion = "REU",
   Romania = "ROU",
   "Russian Federation" = "RUS",
   Rwanda = "RWA",
@@ -330,7 +330,7 @@ export enum CountriesEnum {
   "Western Sahara" = "ESH",
   Yemen = "YEM",
   Zambia = "ZMB",
-  "Zimbabwe" = "ZWE",
+  Zimbabwe = "ZWE",
 }
 
 export interface Position {
