@@ -13,10 +13,3 @@ updates:
       dependencies:
         patterns:
           - "*"
-    ignore:
-      # @rollup/plugin-babel@7 only supports @babel/core ^7
-      - dependency-name: "@babel/*"
-        update-types: ["version-update:semver-major"]
-      # @typescript-eslint only supports typescript <6.1
-      - dependency-name: "typescript"
-        update-types: ["version-update:semver-major"]
