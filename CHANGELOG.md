@@ -1,3 +1,13 @@
+# 2.0.9
+
+### ✨ Features and improvements
+
+- Resolved a security vulnerability: updated the MapLibre GL JS embedded in the browser bundle from 4.7.1 to 6.22.0 to fix a critical XSS sanitizer bypass ([GHSA-jrc7-96c5-q579](https://github.com/advisories/GHSA-jrc7-96c5-q579)) [#302](https://github.com/aws-geospatial/amazon-location-for-maplibre-gl-geocoder/pull/302)
+- Dependency version updates: `@aws-sdk/client-geo-places` and `@aws-sdk/client-location` 3.1189.0, `@maplibre/maplibre-gl-geocoder` 1.10.0 [#317](https://github.com/aws-geospatial/amazon-location-for-maplibre-gl-geocoder/pull/317)
+- Resolved security vulnerabilities in dependencies, including removing `sprintf-js` [#294](https://github.com/aws-geospatial/amazon-location-for-maplibre-gl-geocoder/pull/294), [#295](https://github.com/aws-geospatial/amazon-location-for-maplibre-gl-geocoder/pull/295), [#297](https://github.com/aws-geospatial/amazon-location-for-maplibre-gl-geocoder/pull/297), [#307](https://github.com/aws-geospatial/amazon-location-for-maplibre-gl-geocoder/pull/307)
+- Fix Dependabot alerts: update `cross-spawn` (6.0.10, 7.1.2) and bump `eslint` and `@typescript-eslint` packages so they use patched `minimatch`
+- Bumped several development dependencies, including `@babel/core`, `brace-expansion`, `browserslist`, `handlebars`, `js-yaml`, `markdown-it`, `semver`, `shell-quote` and `fast-xml-parser`
+
 # 2.0.8
 
 ### ✨ Features and improvements
@@ -6,7 +16,6 @@
 
 - Bump markdown-it from 14.1.1 to 14.2.0
 - Bump shell-quote from 1.8.1 to 1.8.4
-- Fix Dependabot alerts: update `cross-spawn` (6.0.10, 7.1.2) and bump `eslint` and `@typescript-eslint` packages so they use patched `minimatch`
 
 # 2.0.7
 ### ✨ Features and improvements
