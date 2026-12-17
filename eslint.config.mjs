@@ -22,6 +22,16 @@ export default [
     },
   },
   {
+    // The e2e suite runs in Node and passes functions to the browser page
+    files: ["e2e/**/*.mjs"],
+    languageOptions: {
+      globals: {
+        ...globals.node,
+        ...globals.browser,
+      },
+    },
+  },
+  {
     files: ["**/*.ts"],
     languageOptions: {
       parser: tsparser,
